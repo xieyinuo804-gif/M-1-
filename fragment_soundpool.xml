@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <ToggleButton
+        android:id="@+id/toggleBtn"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textOff="SoundPool 설정"
+        android:textOn="SoundPool 해제"/>
+
+    <Button
+        android:id="@+id/btnRaw1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Destroy(Raw)"
+        android:enabled="false"/>
+
+    <Button
+        android:id="@+id/btnAsset1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gun(Assets)"
+        android:enabled="false"/>
+
+    <Button
+        android:id="@+id/btnRaw2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="소리재생1(Raw)"
+        android:enabled="false"/>
+
+    <Button
+        android:id="@+id/btnAsset2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="소리재생2(Assets)"
+        android:enabled="false"/>
+
+</LinearLayout>
